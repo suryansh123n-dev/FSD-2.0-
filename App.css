@@ -1,0 +1,15 @@
+.app {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+textarea {
+  width: 300px;
+  height: 100px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
